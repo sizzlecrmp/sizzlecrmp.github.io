@@ -1,0 +1,12 @@
+[
+  {
+    "name": "MINT RUSSIA",
+    "color": "#00FFAA",
+    "status": 0,
+    "recommend": true,
+    "newstatus": false,
+    "edgar_host": "178.130.53.60",
+    "edgar_port": 1329,
+    "id": 1
+  }
+]
